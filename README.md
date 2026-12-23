@@ -119,3 +119,9 @@ This game is built using:
 - **Image Assets**: boom.png explosion animation and sprite images
 
 Enjoy the game!
+
+## License
+
+Original Java source files authored by MicLeh are licensed under MIT
+(see [LICENSE-CODE](LICENSE-CODE)). Images and other third-party assets are
+excluded and retain their respective rights.
